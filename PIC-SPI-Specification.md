@@ -1,13 +1,13 @@
-> The following is a specification for a proposed PIC-based 8-bit Bus-based SPI interface.  It is temporarily hosted on the pic-uart wiki until such a time as a separate repository is created for the pic-spi project.
+The following is a specification for a proposed PIC-based 8-bit Bus-based SPI interface.  It is temporarily hosted on the pic-uart wiki until such a time as a separate repository is created for the pic-spi project.
 
 ***
 
 The pic-spi system uses four addresses on an 8-bit memory bus.  They are as follows:
 
-Address 0:  Reads as a status register, writes as a control register
-Address 1:  Reads and writes as data
-Address 2:  Reads and writes as the LSB of the clock divider
-Address 3:  Reads and writes as the MSB of the clock divider
+* Address 0:  Reads as a status register, writes as a control register
+* Address 1:  Reads and writes as data
+* Address 2:  Reads and writes as the LSB of the clock divider
+* Address 3:  Reads and writes as the MSB of the clock divider
 
 The master clock of the pic-spi runs at approximately 16 MHz.  The SPI clock is derived by dividing this number by the 16-bit value stored in the 16-bit register addressed in address 3 and 4.  The actual divisor is one greater than the value stored in this register.  So a value of 1 will actually divide the clock by 2.  The maximum supported clock frequency is limited to 8 MHz.
 
