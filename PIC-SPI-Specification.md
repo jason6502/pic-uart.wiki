@@ -24,4 +24,5 @@ The physical layer of the SPI protocol consists of four connections between the 
 
 From the point of view of the CPU on the 8-bit data bus, data transfer using the pic-spi proceeds as follows:
 
-1. The CPU configures the pic-spi by writing to the config register (address 0).
+1. The CPU configures the pic-spi by writing to the config register (address 0).  Two bits of the config register are used to specify which of up to four slaves will be addressed by the SPI port.
+
