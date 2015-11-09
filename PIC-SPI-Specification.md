@@ -42,12 +42,12 @@ The meaning of the bits in the configuration register are as follows:
 
 The meaning of the bits in the status register are as follows:
 
-Bit 7:  interrupt flag (cleared on read/write of data register)
-Bit 6:  idle flag
-Bit 5:  receive data available flag (cleared on read of data register)
-Bit 4:  receive data overflow flag (cleared on read of data register)
-Bit 3:  reserved
-Bit 2:  reserved
-Bit 1-0:  slave select
+* Bit 7:  interrupt flag (cleared on read/write of data register)
+* Bit 6:  idle flag
+* Bit 5:  receive data available flag (cleared on read of data register)
+* Bit 4:  receive data overflow flag (cleared on read of data register)
+* Bit 3:  reserved
+* Bit 2:  reserved
+* Bit 1-0:  slave select
 
 When slave mode is supported in the future, bit 7 of the configuration register will become a mode selection (1=master mode, 0=slave mode) and bits 3-0 will become available for use in this mode.  Additionally, the meaning of some of the bits in the status register may change depending on which mode is active as necessary.
