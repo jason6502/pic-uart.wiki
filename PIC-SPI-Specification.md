@@ -29,7 +29,7 @@ From the point of view of the CPU on the 8-bit data bus, data transfer using the
 3. The CPU writes to the data register (address 1).  This is always necessary, even if it is desired to only use the data that is read from the device.  This write initiates the process of sending/receiving data on the SPI bus.
 4. The CPU waits for the SPI idle flag to go high (this may also be configured to generate an interrupt).
 5. If received data is sought, the CPU reads from the data register (address 1).  This is optional.  However, if this step is performed and interrupts are enabled, another interrupt will be generated when the idle flag goes high again.
-6. We loop back to step 2 until the transfer has been completed.
+6. We loop back to step 2 (or 3 if step 5 is skipped) until the transfer has been completed.
 
 The meaning of the bits in the configuration register are as follows:
 
