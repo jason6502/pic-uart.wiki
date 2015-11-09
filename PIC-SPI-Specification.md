@@ -71,4 +71,4 @@ Secondary prescaler:
 * ...:
 * 000: m=8
 
-SPI Clock frequency is determined by 16 MHz / (n * m)
+SPI Clock frequency = 16 MHz / (n * m)
