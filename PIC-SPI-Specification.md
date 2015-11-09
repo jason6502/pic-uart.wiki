@@ -72,3 +72,5 @@ Secondary prescaler:
 * 000: m=8
 
 SPI Clock frequency = 16 MHz / (n * m)
+
+Note:  n=1, m=1 (0b11111) is illegal as clock frequencies above 8 MHz are not allowed.  It will be interpreted as 0b11110 -- 8 MHz.
