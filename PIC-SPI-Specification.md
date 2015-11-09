@@ -1,4 +1,4 @@
-The following is a specification for a proposed PIC-based 8-bit Bus-based SPI interface.  It is temporarily hosted on the pic-uart wiki until such a time as a separate repository is created for the pic-spi project.
+> The following is a specification for a proposed PIC-based 8-bit Bus-based SPI interface.  It is temporarily hosted on the pic-uart wiki until such a time as a separate repository is created for the pic-spi project.
 
 ***
 
@@ -33,12 +33,12 @@ From the point of view of the CPU on the 8-bit data bus, data transfer using the
 
 The meaning of the bits in the configuration register are as follows:
 
-Bit 7:  chip enable
-Bit 6:  irq enable (generate interrupts)
-Bit 5:  clock polarity
-Bit 4:  sample polarity
-Bit 3-2:  clock prescaler
-Bit 1-0:  slave select
+* Bit 7:  chip enable
+* Bit 6:  irq enable (generate interrupts)
+* Bit 5:  clock polarity
+* Bit 4:  sample polarity
+* Bit 3-2:  clock prescaler
+* Bit 1-0:  slave select
 
 The meaning of the bits in the status register are as follows:
 
