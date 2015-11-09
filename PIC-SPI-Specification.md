@@ -60,15 +60,15 @@ The meaning of the bits in the clock prescaler register (address 2) are as follo
 * Bit 2-0:  secondary prescaler
 
 Primary prescaler:
-* 11: 1
-* 10: 4
-* 01: 16
-* 00: 64
+* 11: n=1
+* 10: n=4
+* 01: n=16
+* 00: n=64
 
 Secondary prescaler:
-* 111: 1
-* 110: 2
-* ...
-* 000: 8
+* 111: m=1
+* 110: m=2
+* ...:
+* 000: m=8
 
-SPI Clock frequency is determined by 16 MHz / (primary prescaler * secondary prescaler)
+SPI Clock frequency is determined by 16 MHz / (n * m)
