@@ -9,7 +9,7 @@ The pic-spi system uses four addresses on an 8-bit memory bus.  They are as foll
 * Address 2:  Reads and writes as the SPI clock prescaler
 * Address 3:  Reserved
 
-The master clock of the pic-spi runs at approximately 16 MHz.  This clock frequency is divided down based on the 5-bit value in the SPI clock prescaler register.  The maximum supported clock frequency is limited to 8 MHz.
+The master clock of the pic-spi runs at approximately 16 MHz.  This clock frequency is divided down based on the 5-bit value in the SPI clock prescaler register.  The maximum supported clock frequency is hardware limited to 8 MHz.
 
 SPI is a bidirectional protocol.  In other words, for every byte that is transmitted (or received), another byte is simultaneously received (or transmitted).  Some devices are inherently read-only (like an ADC) but still need to have data written to them for configuration and command.  Other devices are inherently write-only (like a DAC) and may not need to be physically connected to a read line unless it is desired to receive status information from them.
 
